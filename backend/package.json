@@ -1,0 +1,32 @@
+{
+  "name": "ventilacion-mecanica-backend",
+  "version": "1.0.0",
+  "description": "Backend para aplicación de estudios en ventilación mecánica",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "init-db": "node migrations/init-db.js",
+    "test-api": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "ventilacion-mecanica",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "exceljs": "^4.4.0",
+    "archiver": "^5.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
